@@ -1,0 +1,15 @@
+this is the sample test output file
+i am testing to write a text file from python
+this is the append test i am doing here
+this is the append test i am doing here
+hello world
+this is the append test i am doing here
+hello world
+this is the append test i am doing here
+hello world
+this is the append test i am doing here
+hello world
+this is the append test i am doing here
+hello world
+this is the append test i am doing here
+hello world
